@@ -1,3 +1,4 @@
+# L=20000 nodes: fixed deterministic search budget
 import json as j,os,sys,urllib.request as u,urllib.error as e
 E=os.environ.get("MAKEFUN_ENV_URL") or sys.exit("x")
 L=20000
